@@ -7,3 +7,9 @@
 * cp app/Config/database.php.default app/Config/database.php (supply correct value)
 
 
+## Default admin login
++ URL www.your-media-pub-portal.com/admin
++ Email: admin@gmail.com 
++ Password: password
++ Please update the password as soon as you have installed the application correctly.
+
